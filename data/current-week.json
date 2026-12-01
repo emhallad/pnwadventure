@@ -6,7 +6,7 @@
   },
   "baseLocation": "Tri-Cities, Washington",
   "updated": "December 1, 2026",
-  "summary": "Local-first brief: Chinook organizer email announces Chamna MTB finale and chili feed; Candy Land Run official registration lists places; Pullman Winter Ultras is a regional lead. Local holiday festivities and live music round out the weekend. Climb 89 is listed sold out and excluded. Weather, ski openings, road/trail access and some event availability not independently verified; no ski trip or motorcycle track day endorsed. Full required calendar sweep incomplete.",
+  "summary": "Local-first brief: Chinook organizer email announces Chamna MTB finale and chili feed; Candy Land Run official registration lists places; Pullman Winter Ultras is a regional lead. Local holiday festivities and live music round out the weekend. Climb 89 is listed sold out and excluded. Weather, ski openings, road/trail access and some event availability not independently verified; no ski trip or motorcycle track day endorsed. Full required calendar sweep incomplete. Includes six user-supplied recurring local cycling rides, including Wednesday Dec 2. Check club posts for cancellations and conflicts; current-week confirmation unavailable.",
   "recommendations": [
     {
       "rank": 1,
@@ -52,6 +52,90 @@
     },
     {
       "rank": 4,
+      "title": "Greenies Wednesday Night Ride",
+      "category": "Road Cycling",
+      "timing": "Wednesday Dec 2, 6 PM",
+      "location": "Greenies, Richland, WA",
+      "driveTime": "Local",
+      "cost": "Check club; no fee confirmed",
+      "weather": "Check frost, ice, wind and organizer updates; forecast not verified",
+      "exceptional": false,
+      "description": "Lights required. Weekly night ride. Recurring schedule supplied by user; this week's ride not independently confirmed.",
+      "why": "Local cycling fitness and community.",
+      "url": "https://www.strava.com/clubs/157689/discussion"
+    },
+    {
+      "rank": 5,
+      "title": "Greenies Saturday Ride",
+      "category": "Road Cycling",
+      "timing": "Saturday Dec 5, 8 AM",
+      "location": "Richland, WA; confirm start in club post",
+      "driveTime": "Local",
+      "cost": "Check club; no fee confirmed",
+      "weather": "Check frost, ice, wind and organizer updates; forecast not verified",
+      "exceptional": false,
+      "description": "Weekly group ride; check route and meeting point. Recurring schedule supplied by user; this week's ride not independently confirmed.",
+      "why": "Local cycling fitness and community.",
+      "url": "https://www.strava.com/clubs/157689/discussion"
+    },
+    {
+      "rank": 6,
+      "title": "Grindline Gravel Club Saturday Ride",
+      "category": "Gravel / Cyclocross",
+      "timing": "Saturday Dec 5, 8 AM",
+      "location": "Ethos Bakery, Keene & Queensgate, South Richland, WA",
+      "driveTime": "Local",
+      "cost": "Free",
+      "weather": "Check frost, ice, wind and organizer updates; forecast not verified",
+      "exceptional": false,
+      "description": "Free, no-drop Zone 2 endurance ride; A long and B short routes, all levels welcome. Instagram @GRINDLINE.GRAVEL. Building toward Heaven of the South gravel fondo in March. Recurring schedule supplied by user; this week's ride not independently confirmed.",
+      "why": "Local cycling fitness and community.",
+      "url": "https://www.strava.com/clubs/grindline"
+    },
+    {
+      "rank": 7,
+      "title": "Chinook Saturday Gravel Ride",
+      "category": "Gravel / Cyclocross",
+      "timing": "Saturday Dec 5, 9 AM",
+      "location": "Wake Up Call, George Washington Way, Richland, WA",
+      "driveTime": "Local",
+      "cost": "Check club; no fee confirmed",
+      "weather": "Check frost, ice, wind and organizer updates; forecast not verified",
+      "exceptional": false,
+      "description": "9 AM through May 1, 2027; gravel bikes through April 3. Confirm whether special Chamna race supersedes regular ride. Recurring schedule supplied by user; this week's ride not independently confirmed.",
+      "why": "Local cycling fitness and community.",
+      "url": "https://chinookcycling.org/"
+    },
+    {
+      "rank": 8,
+      "title": "Greenies Climbing & Croissants / Gravel Ride",
+      "category": "Gravel / Cyclocross",
+      "timing": "Sunday Dec 6, 8 AM",
+      "location": "701 George Washington Way, Richland, WA 99352",
+      "driveTime": "Local",
+      "cost": "Check club; no fee confirmed",
+      "weather": "Check frost, ice, wind and organizer updates; forecast not verified",
+      "exceptional": false,
+      "description": "Climbing and Croissants or gravel ride depending on club post. Recurring schedule supplied by user; this week's ride not independently confirmed.",
+      "why": "Local cycling fitness and community.",
+      "url": "https://www.strava.com/clubs/157689/discussion"
+    },
+    {
+      "rank": 9,
+      "title": "Chinook Sunday Gravel Ride",
+      "category": "Gravel / Cyclocross",
+      "timing": "Sunday Dec 6, 9 AM",
+      "location": "Chamna West Parking Lot, Richland, WA",
+      "driveTime": "Local",
+      "cost": "Check club; no fee confirmed",
+      "weather": "Check frost, ice, wind and organizer updates; forecast not verified",
+      "exceptional": false,
+      "description": "9 AM through May 2, 2027; gravel bikes through April 4. Recurring schedule supplied by user; this week's ride not independently confirmed.",
+      "why": "Local cycling fitness and community.",
+      "url": "https://chinookcycling.org/"
+    },
+    {
+      "rank": 10,
       "title": "Richland Winter Wonderland kickoff",
       "category": "Concerts / Festivals",
       "timing": "Sat Dec 5, from 4 PM",
@@ -65,21 +149,7 @@
       "url": "https://www.visittri-cities.com/"
     },
     {
-      "rank": 5,
-      "title": "Columbia River endurance ride",
-      "category": "Road Cycling",
-      "timing": "Sun daylight; self-guided",
-      "location": "Richland, WA",
-      "driveTime": "Local",
-      "cost": "Free",
-      "weather": "Check pavement ice and wind",
-      "exceptional": false,
-      "description": "Flexible lowland endurance session.",
-      "why": "Flexible lowland endurance session.",
-      "url": "https://www.visittri-cities.com/"
-    },
-    {
-      "rank": 6,
+      "rank": 11,
       "title": "Benton City Holiday Fest",
       "category": "Concerts / Festivals",
       "timing": "Fri–Sun Dec 4–6",
@@ -93,7 +163,7 @@
       "url": "https://www.visittri-cities.com/"
     },
     {
-      "rank": 7,
+      "rank": 12,
       "title": "Prosser tree lighting",
       "category": "Concerts / Festivals",
       "timing": "Fri Dec 4, 4–7 PM",
@@ -107,7 +177,7 @@
       "url": "https://teamdavisre.com/events/"
     },
     {
-      "rank": 8,
+      "rank": 13,
       "title": "Handel's Messiah",
       "category": "Concerts / Festivals",
       "timing": "Fri 7 PM or Sat 3 PM",
@@ -121,7 +191,7 @@
       "url": "https://artscentertaskforce.org/events/category/live-music/map/?tribe-bar-date=2026-12-04"
     },
     {
-      "rank": 9,
+      "rank": 14,
       "title": "Toyota Center hockey",
       "category": "Concerts / Festivals",
       "timing": "Sat Dec 5, 6:05 PM",
@@ -135,7 +205,7 @@
       "url": "https://bentonfranklin.com/events/?bf_page=2"
     },
     {
-      "rank": 10,
+      "rank": 15,
       "title": "Cirque Musica Holiday Wonderland",
       "category": "Concerts / Festivals",
       "timing": "Sun Dec 6, 3 and 7 PM listed",
@@ -149,7 +219,7 @@
       "url": "https://teamdavisre.com/events/"
     },
     {
-      "rank": 11,
+      "rank": 16,
       "title": "Pasco Winterfest",
       "category": "Concerts / Festivals",
       "timing": "Sat Dec 5, 3–6 PM",
@@ -163,7 +233,7 @@
       "url": "https://teamdavisre.com/events/"
     },
     {
-      "rank": 12,
+      "rank": 17,
       "title": "Kennewick holiday parade",
       "category": "Concerts / Festivals",
       "timing": "Sat Dec 5, 10 AM–1 PM",
@@ -177,7 +247,7 @@
       "url": "https://teamdavisre.com/events/"
     },
     {
-      "rank": 13,
+      "rank": 18,
       "title": "Dan Myers",
       "category": "Concerts / Festivals",
       "timing": "Fri 5 PM",
@@ -191,7 +261,7 @@
       "url": "https://tricityvibe.com/events-2/events-grid/"
     },
     {
-      "rank": 14,
+      "rank": 19,
       "title": "ZG3",
       "category": "Concerts / Festivals",
       "timing": "Fri 7–10 PM",
@@ -205,7 +275,7 @@
       "url": "https://tricityvibe.com/events-2/events-grid/"
     },
     {
-      "rank": 15,
+      "rank": 20,
       "title": "Mel Peterson — Motown",
       "category": "Concerts / Festivals",
       "timing": "Fri 6–8:30 PM",
@@ -219,7 +289,7 @@
       "url": "https://tricityvibe.com/events-2/events-grid/"
     },
     {
-      "rank": 16,
+      "rank": 21,
       "title": "Albany Opal",
       "category": "Concerts / Festivals",
       "timing": "Fri 5:30–7:30 PM",
@@ -233,21 +303,7 @@
       "url": "https://tricityvibe.com/events-2/events-grid/"
     },
     {
-      "rank": 17,
-      "title": "Luke Basile",
-      "category": "Concerts / Festivals",
-      "timing": "Fri 6–8 PM",
-      "location": "Henry Earl Estate Wines, Walla Walla, WA",
-      "driveTime": "~1 hr",
-      "cost": "Cover/availability unverified; purchases extra",
-      "weather": "Indoor venue expected",
-      "exceptional": false,
-      "description": "Specific local calendar listing; verify with venue before attending.",
-      "why": "Specific local calendar listing; verify with venue before attending.",
-      "url": "https://tricityvibe.com/events-2/events-grid/"
-    },
-    {
-      "rank": 18,
+      "rank": 22,
       "title": "Bobby & Nicole",
       "category": "Concerts / Festivals",
       "timing": "Fri 6–9 PM",
@@ -261,21 +317,7 @@
       "url": "https://tricityvibe.com/events-2/events-grid/"
     },
     {
-      "rank": 19,
-      "title": "Zac Burrell",
-      "category": "Concerts / Festivals",
-      "timing": "Fri 6 PM",
-      "location": "Paper Street Brewing, Pasco, WA",
-      "driveTime": "Local",
-      "cost": "Cover/availability unverified; purchases extra",
-      "weather": "Indoor venue expected",
-      "exceptional": false,
-      "description": "Specific local calendar listing; verify with venue before attending.",
-      "why": "Specific local calendar listing; verify with venue before attending.",
-      "url": "https://tricityvibe.com/events-2/events-grid/"
-    },
-    {
-      "rank": 20,
+      "rank": 23,
       "title": "Three Rivers Saxtette",
       "category": "Concerts / Festivals",
       "timing": "Sat 5 PM",
@@ -289,7 +331,7 @@
       "url": "https://tricityvibe.com/events-2/events-grid/"
     },
     {
-      "rank": 21,
+      "rank": 24,
       "title": "Fam Jams",
       "category": "Concerts / Festivals",
       "timing": "Sat 9 PM",
@@ -303,7 +345,7 @@
       "url": "https://tricityvibe.com/events-2/events-grid/"
     },
     {
-      "rank": 22,
+      "rank": 25,
       "title": "Luke Basile & Zac Burrell Band",
       "category": "Concerts / Festivals",
       "timing": "Sat 6–10 PM",
@@ -317,7 +359,7 @@
       "url": "https://tricityvibe.com/events-2/events-grid/"
     },
     {
-      "rank": 23,
+      "rank": 26,
       "title": "Blue Heron",
       "category": "Concerts / Festivals",
       "timing": "Sat 7–9 PM",
@@ -331,21 +373,7 @@
       "url": "https://tricityvibe.com/events-2/events-grid/"
     },
     {
-      "rank": 24,
-      "title": "Jeff Davis",
-      "category": "Concerts / Festivals",
-      "timing": "Sat 6–9 PM",
-      "location": "Perch Cantina, Richland, WA",
-      "driveTime": "Local",
-      "cost": "Cover/availability unverified; purchases extra",
-      "weather": "Indoor venue expected",
-      "exceptional": false,
-      "description": "Specific local calendar listing; verify with venue before attending.",
-      "why": "Specific local calendar listing; verify with venue before attending.",
-      "url": "https://tricityvibe.com/events-2/events-grid/"
-    },
-    {
-      "rank": 25,
+      "rank": 27,
       "title": "Dutch Donley",
       "category": "Concerts / Festivals",
       "timing": "Sat 4–6 PM",
@@ -359,7 +387,7 @@
       "url": "https://tricityvibe.com/events-2/events-grid/"
     },
     {
-      "rank": 26,
+      "rank": 28,
       "title": "Groove Principal Christmas party",
       "category": "Concerts / Festivals",
       "timing": "Sat 8 PM–midnight",
@@ -373,7 +401,7 @@
       "url": "https://tricityvibe.com/events-2/events-grid/"
     },
     {
-      "rank": 27,
+      "rank": 29,
       "title": "Angel Urrea",
       "category": "Concerts / Festivals",
       "timing": "Sun 2–5 PM",
@@ -387,7 +415,7 @@
       "url": "https://tricityvibe.com/events-2/events-grid/"
     },
     {
-      "rank": 28,
+      "rank": 30,
       "title": "Phil Lynch & students — bluegrass brunch",
       "category": "Concerts / Festivals",
       "timing": "Sun 11 AM–1 PM",
